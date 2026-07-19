@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life Changer Job - Apply Now</title>  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #101828, #1d4ed8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      background: white;
+      border-radius: 18px;
+      padding: 30px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    }
+
+    .logo {
+      text-align: center;
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #111827;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #6b7280;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 7px;
+      font-weight: bold;
+      color: #374151;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #d1d5db;
+      border-radius: 9px;
+      font-size: 15px;
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: #2563eb;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 14px;
+      border: none;
+      border-radius: 9px;
+      background: #2563eb;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    .notice {
+      margin-top: 18px;
+      padding: 12px;
+      background: #f3f4f6;
+      border-radius: 8px;
+      font-size: 12px;
+      color: #4b5563;
+      line-height: 1.5;
+    }
+
+    #success {
+      display: none;
+      text-align: center;
+      margin-top: 20px;
+      padding: 15px;
+      border-radius: 8px;
+      background: #dcfce7;
+      color: #166534;
+      font-weight: bold;
+    }
+  </style></head><body>  <div class="container"><div class="logo">🚀</div>
+
+<h1>Life Changer Job</h1>
+
+<p class="subtitle">
+  Submit your application and take the next step toward your future.
+</p>
+
+<form id="jobForm">
+
+  <label for="name">Full Name</label>
+  <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+  <label for="fatherName">Father Name</label>
+  <input type="text" id="fatherName" name="fatherName" placeholder="Enter father's name" required>
+
+  <label for="cnic">CNIC</label>
+  <input type="text" id="cnic" name="cnic" placeholder="XXXXX-XXXXXXX-X" required>
+
+  <label for="phone">Phone Number</label>
+  <input type="tel" id="phone" name="phone" placeholder="03XXXXXXXXX" required>
+
+  <label for="city">City</label>
+  <input type="text" id="city" name="city" placeholder="Enter your city" required>
+
+  <button type="submit">Submit Application</button>
+
+</form>
+
+<div id="success">
+  ✅ Your application has been submitted successfully!
+</div>
+
+<div class="notice">
+  🔒 Your information will be used only for job application purposes.
+  Please submit accurate information.
+</div>
+
+  </div>  <script>
+    document.getElementById("jobForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      document.getElementById("jobForm").style.display = "none";
+      document.getElementById("success").style.display = "block";
+    });
+  </script></body>
+  </html>
