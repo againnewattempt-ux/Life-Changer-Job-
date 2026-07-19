@@ -1,8 +1,11 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Life Changer Job - Apply Now</title>  <style>
+  <title>Life Changer Job - Apply Now</title>
+
+  <style>
     * {
       box-sizing: border-box;
       margin: 0;
@@ -53,7 +56,7 @@
       color: #374151;
     }
 
-    input, select {
+    input {
       width: 100%;
       padding: 13px;
       border: 1px solid #d1d5db;
@@ -62,7 +65,7 @@
       outline: none;
     }
 
-    input:focus, select:focus {
+    input:focus {
       border-color: #2563eb;
     }
 
@@ -77,10 +80,6 @@
       font-size: 17px;
       font-weight: bold;
       cursor: pointer;
-    }
-
-    button:hover {
-      background: #1d4ed8;
     }
 
     .notice {
@@ -103,50 +102,82 @@
       color: #166534;
       font-weight: bold;
     }
-  </style></head><body>  <div class="container"><div class="logo">🚀</div>
+  </style>
+</head>
 
-<h1>Life Changer Job</h1>
+<body>
 
-<p class="subtitle">
-  Submit your application and take the next step toward your future.
-</p>
+  <div class="container">
 
-<form id="jobForm">
+    <div class="logo">🚀</div>
 
-  <label for="name">Full Name</label>
-  <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+    <h1>Life Changer Job</h1>
 
-  <label for="fatherName">Father Name</label>
-  <input type="text" id="fatherName" name="fatherName" placeholder="Enter father's name" required>
+    <p class="subtitle">
+      Submit your application and take the next step toward your future.
+    </p>
 
-  <label for="cnic">CNIC</label>
-  <input type="text" id="cnic" name="cnic" placeholder="XXXXX-XXXXXXX-X" required>
+    <form id="jobForm">
 
-  <label for="phone">Phone Number</label>
-  <input type="tel" id="phone" name="phone" placeholder="03XXXXXXXXX" required>
+      <label>Full Name</label>
+      <input type="text" id="name" required>
 
-  <label for="city">City</label>
-  <input type="text" id="city" name="city" placeholder="Enter your city" required>
+      <label>Father Name</label>
+      <input type="text" id="fatherName" required>
 
-  <button type="submit">Submit Application</button>
+      <label>CNIC</label>
+      <input type="text" id="cnic" placeholder="XXXXX-XXXXXXX-X" required>
 
-</form>
+      <label>Phone Number</label>
+      <input type="tel" id="phone" placeholder="03XXXXXXXXX" required>
 
-<div id="success">
-  ✅ Your application has been submitted successfully!
-</div>
+      <label>City</label>
+      <input type="text" id="city" required>
 
-<div class="notice">
-  🔒 Your information will be used only for job application purposes.
-  Please submit accurate information.
-</div>
+      <button type="submit">Submit Application</button>
 
-  </div>  <script>
+    </form>
+
+    <div id="success">
+      ✅ Your application has been submitted successfully!
+    </div>
+
+    <div class="notice">
+      🔒 Your information will be used only for job application purposes.
+      Please submit accurate information.
+    </div>
+
+  </div>
+
+  <script>
+
+    const SCRIPT_URL =
+    "https://script.google.com/macros/s/AKfycbz9BBkOeR5EJPAvUtdV8j3IY8ejyMW1VA0FySLjbS7xccjhRi4EUFZcwGlQdtsxcMTP/exec";
+
     document.getElementById("jobForm").addEventListener("submit", function(event) {
+
       event.preventDefault();
+
+      const data = {
+        name: document.getElementById("name").value,
+        fatherName: document.getElementById("fatherName").value,
+        cnic: document.getElementById("cnic").value,
+        phone: document.getElementById("phone").value,
+        city: document.getElementById("city").value
+      };
+
+      fetch(SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        body: JSON.stringify(data)
+      });
 
       document.getElementById("jobForm").style.display = "none";
       document.getElementById("success").style.display = "block";
+
     });
-  </script></body>
-  </html>
+
+  </script>
+
+</body>
+</html>
